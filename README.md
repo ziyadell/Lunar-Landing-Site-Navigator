@@ -1,5 +1,9 @@
 # LunaNav — Lunar Landing Site Navigator
 
+<p align="center">
+  <a href="https://www.afuq.website/"><img src="docs/lunanav.gif" width="860" alt="LunaNav walkthrough: start a mission, play time forward, switch region, drop to the surface view, open the analysis"></a>
+</p>
+
 **By Team AFUQ.** LunaNav is a browser application for studying when the Sun and the Earth are visible from
 NASA's nine candidate landing regions near the lunar south pole (Artemis campaign). For one
 observation point in each region it computes the Sun and Earth directions at any time between
